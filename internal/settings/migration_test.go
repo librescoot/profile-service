@@ -31,9 +31,9 @@ apn = "internet"
 
 	expected := map[string]string{
 		"scooter.brake-hibernation": "true",
-		"alarm.enabled":            "true",
-		"dashboard.units":          "metric",
-		"cellular.apn":             "internet",
+		"alarm.enabled":             "true",
+		"dashboard.units":           "metric",
+		"cellular.apn":              "internet",
 	}
 
 	for key, want := range expected {

@@ -7,7 +7,7 @@ import (
 func TestMerge_GlobalOnly(t *testing.T) {
 	global := map[string]string{
 		"scooter.brake-hibernation": "true",
-		"alarm.enabled":            "true",
+		"alarm.enabled":             "true",
 	}
 
 	result := Merge(global, nil)

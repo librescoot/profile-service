@@ -9,7 +9,7 @@ func TestGlobalSettings_SetAndGet(t *testing.T) {
 
 	err := store.SetGlobalSettings(map[string]string{
 		"scooter.brake-hibernation": "true",
-		"alarm.enabled":            "true",
+		"alarm.enabled":             "true",
 	})
 	if err != nil {
 		t.Fatalf("SetGlobalSettings error: %v", err)
